@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ТОВ «НЕОЛОДЖИК» (NEOLOGIC) — Комп’ютерна техніка, мережі та енергонезалежність в Одесі</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="ТОВ Неолоджик — на головну">
+        <span class="logo-mark">NL</span>
+        <span class="logo-text">ТОВ «НЕОЛОДЖИК»</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Головна</a></li>
+          <li><a href="#services" class="nav-link">Послуги</a></li>
+          <li><a href="#about" class="nav-link">Про нас</a></li>
+          <li><a href="#contacts" class="nav-link">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Перемкнути світлу або темну тему">
+          <span class="theme-icon" id="themeIcon">[Н]</span>
+          <span class="theme-label" id="themeLabel">Темна тема</span>
+        </button>
+
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Відкрити мобільне меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- РОЗДІЛ 1: ГОЛОВНА -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">На ІТ-ринку з 1999 року • ЄДРПОУ 30646553 • м. Одеса, Італійський б-р, 6</span>
+          <h1>Комп’ютерна техніка, мережеві рішення та системи енергонезалежності</h1>
+          <p class="hero-lead">
+            Одеська ІТ-компанія ТОВ «НЕОЛОДЖИК» (NEOLOGIC) здійснює комплексні B2B та роздрібні поставки
+            комп’ютерного й серверного обладнання, кабельної продукції, ДБЖ, систем безпеки та надає повний спектр сервісних ІТ-послуг.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contacts" class="btn btn-primary">Залишити заявку</a>
+            <a href="#services" class="btn btn-outline">Напрями та послуги</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>З 1999 р.</strong>
+              <span>досвіду роботи в Одесі</span>
+            </div>
+            <div class="stat-item">
+              <strong>B2B / ПДВ</strong>
+              <span>корпоративні поставки й тендери</span>
+            </div>
+            <div class="stat-item">
+              <strong>Сервіс</strong>
+              <span>власний сервісний центр та ІТ-підтримка</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="code-window">
+            <div class="window-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="window-title">neologic-company.json</span>
+            </div>
+            <pre><code>const neologicProfile = {
+  company: "ТОВ «НЕОЛОДЖИК»",
+  edrpou: "30646553",
+  founded: 1999,
+  office: "м. Одеса, Італійський б-р, 6",
+  store: "neologic.net.ua",
+  focus: [
+    "ПК, ноутбуки, B2B та тендери з ПДВ",
+    "Мережі LAN і кабель «Одескабель»",
+    "ДБЖ, інвертори, відеоспостереження",
+    "Сервісний центр та ІТ-адміністрування"
+  ]
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РОЗДІЛ 2: ПОСЛУГИ ТА НАПРЯМИ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Напрями роботи та послуги</h2>
+          <p>Постачання ІТ-обладнання для дому, бізнесу й держсектору, проєктування мереж та сервісне обслуговування.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="service-card">
+            <div class="card-icon">B2B</div>
+            <h3>Комп’ютерна техніка та B2B-поставки</h3>
+            <p>Комп’ютери, ноутбуки, комплектуючі, оргтехніка, ліцензійне ПЗ і периферія — у роздріб через каталог NEOLOGIC та гуртом за безготівковим розрахунком із ПДВ і в тендерах Prozorro.</p>
+            <ul class="card-tags">
+              <li>ПК та ноутбуки</li>
+              <li>Безготівка з ПДВ</li>
+              <li>Тендери B2B/B2G</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon">LAN</div>
+            <h3>Мережеве та кабельне обладнання</h3>
+            <p>Дистрибуція кабельно-провідникової продукції (зокрема ПАТ «Одескабель» — вита пара, оптоволокно, силовий кабель), комутаторів, маршрутизаторів і серверних шаф для ЛОМ.</p>
+            <ul class="card-tags">
+              <li>Одескабель</li>
+              <li>Вита пара та оптика</li>
+              <li>Активне LAN-обладнання</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon">UPS</div>
+            <h3>Енергонезалежність та безпека</h3>
+            <p>Джерела безперебійного живлення (ДБЖ/UPS), інвертори, акумулятори й зарядні станції для безперервної роботи офісів, а також системи IP-відеоспостереження і сигналізації.</p>
+            <ul class="card-tags">
+              <li>ДБЖ та інвертори</li>
+              <li>Зарядні станції</li>
+              <li>Відеоспостереження</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="card-icon">SRV</div>
+            <h3>Сервісний центр та ІТ-послуги</h3>
+            <p>Діагностика й ремонт ПК, ноутбуків, принтерів, БФП і ДБЖ, заправка картриджів, монтаж і налаштування локальних мереж, системне адміністрування та супровід веб-каталогу.</p>
+            <ul class="card-tags">
+              <li>Ремонт ПК, БФП і ДБЖ</li>
+              <li>Монтаж мереж LAN</li>
+              <li>ІТ-супровід</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- РОЗДІЛ 3: ПРО НАС -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2>Про ТОВ «НЕОЛОДЖИК»</h2>
+          <p>
+            <strong>ТОВ «НЕОЛОДЖИК» (NEOLOGIC, код ЄДРПОУ 30646553)</strong> — одеська ІТ-компанія, що працює з 1999 року
+            та поєднує власний інтернет-магазин комп’ютерної техніки (<code>neologic.net.ua</code>), корпоративний відділ
+            комплексних поставок для бізнесу й бюджетних установ та інженерно-сервісну службу.
+          </p>
+          <p>
+            Підприємство забезпечує клієнтів надійною комп’ютерною технікою, кабельною продукцією «Одескабель»,
+            системами резервного живлення та професійним сервісним обслуговуванням, а також співпрацює з закладами
+            фахової передвищої та вищої освіти м. Одеси як база виробничо-технологічної практики ІТ-спеціальностей.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-box">
+            <h4>Корпоративний сегмент і інтернет-магазин</h4>
+            <p>Понад 25 років стабільних поставок обладнання, робота з ПДВ, участь у публічних закупівлях та оперативна логістика.</p>
+          </div>
+          <div class="highlight-box">
+            <h4>Інженерний та веб-підрозділ</h4>
+            <p>Супровід онлайн-каталогу компанії, системне адміністрування, монтаж СКС/LAN та ремонт офісної й комп’ютерної техніки.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РОЗДІЛ 4: КОНТАКТИ ТА ПЕРЕВІРКА ФОРМИ В БРАУЗЕРІ -->
+    <section class="section" id="contacts">
+      <div class="container contacts-grid">
+        <div class="contact-info">
+          <h2>Контакти</h2>
+          <p>Звертайтеся до офісу продажів або сервісного центру ТОВ «НЕОЛОДЖИК» для замовлення обладнання, B2B-рахунку чи ремонту техніки.</p>
+
+          <ul class="contact-list">
+            <li><strong>Офіс та магазин:</strong> 65012, м. Одеса, Італійський бульвар, 6</li>
+            <li><strong>Сервісний центр:</strong> м. Одеса, вул. Пироговська, 13/3, тел. (048) 728-76-27</li>
+            <li><strong>Телефон багатоканальний:</strong> +38 (048) 728-3-728</li>
+            <li><strong>Електронна пошта:</strong> office@neologic.com.ua • Каталог: neologic.net.ua</li>
+            <li><strong>Графік роботи:</strong> Пн–Пт, 10:00 – 18:00 (Сб–Нд — вихідні)</li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <h3>Форма заявки клієнта / B2B-запиту</h3>
+          <p class="form-note">Поля, позначені *, проходять клієнтську перевірку в браузері.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="userName">Ім’я або організація *</label>
+              <input type="text" id="userName" name="userName" placeholder="Наприклад: Артем Зайденцаль" autocomplete="name" />
+              <small class="field-error" id="errName"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Електронна пошта *</label>
+              <input type="email" id="userEmail" name="userEmail" placeholder="client@company.od.ua" autocomplete="email" />
+              <small class="field-error" id="errEmail"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="userService">Напрям звернення</label>
+              <select id="userService" name="userService">
+                <option value="b2b">Поставка ПК та техніки (роздріб / B2B з ПДВ)</option>
+                <option value="lan">Мережеве обладнання та кабель «Одескабель»</option>
+                <option value="ups">ДБЖ, інвертори, енергонезалежність і відеонагляд</option>
+                <option value="service">Сервісний центр (ремонт ПК, БФП, ДБЖ, монтаж LAN)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="userMessage">Опис запиту *</label>
+              <textarea id="userMessage" name="userMessage" rows="4" placeholder="Вкажіть потрібне обладнання, специфікацію або сервісну послугу (мінімум 10 символів)..."></textarea>
+              <small class="field-error" id="errMessage"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Перевірити форму в браузері</button>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 1999–2026 ТОВ «НЕОЛОДЖИК» (ЄДРПОУ 30646553), м. Одеса, Італійський бульвар, 6. Тел.: (048) 728-3-728.</p>
+      <p class="footer-meta">Виконано у межах виробничо-технологічної практики (гр. 4РП-10, Зайденцаль А.І.)</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
