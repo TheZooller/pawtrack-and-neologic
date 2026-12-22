@@ -1,0 +1,687 @@
+{
+  "session_id": "WALK-20261217-03",
+  "tested_build": "Мобільна вебверсія PawTrack v1.0.0 (pawtrack_smartphone_web, Chrome Mobile 131 / Android 13, HTTPS Geolocation API + localStorage)",
+  "route_number": 3,
+  "condition": "Третє проходження — з вимкненням мобільних даних та Wi-Fi на 1 хвилину (02:00–03:00)",
+  "dog_profile": {
+    "name": "Рекс (вигаданий профіль)",
+    "breed": "Бігль",
+    "age_years": 3,
+    "weight_kg": 13.5
+  },
+  "public_location": "м. Одеса, ЦПКіВ ім. Т.Г. Шевченка (Суворовська алея)",
+  "started_at": "2026-12-17T15:20:00",
+  "ended_at": "2026-12-17T15:26:00",
+  "total_wall_time_sec": 360,
+  "offline_window_sec": 60,
+  "offline_points_buffered": 12,
+  "active_duration_sec": 360,
+  "active_duration_mmss": "06:00",
+  "stopwatch_control_sec": 360.5,
+  "stopwatch_control_mmss": "06:00,5",
+  "stopwatch_diff_sec": 0.5,
+  "distance_m": 317.5,
+  "distance_km": 0.317,
+  "gps_points_saved": 73,
+  "gps_points_filtered_accuracy": 1,
+  "data_loss_points": 0,
+  "points": [
+    {
+      "seq": 1,
+      "timestamp": "2026-12-17T15:20:00",
+      "lat": 46.47651,
+      "lon": 30.75392,
+      "accuracy_m": 6.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 2,
+      "timestamp": "2026-12-17T15:20:05",
+      "lat": 46.476543,
+      "lon": 30.753978,
+      "accuracy_m": 7.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 3,
+      "timestamp": "2026-12-17T15:20:10",
+      "lat": 46.476579,
+      "lon": 30.754035,
+      "accuracy_m": 7.9,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 4,
+      "timestamp": "2026-12-17T15:20:15",
+      "lat": 46.476618,
+      "lon": 30.754092,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 5,
+      "timestamp": "2026-12-17T15:20:20",
+      "lat": 46.476658,
+      "lon": 30.754148,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 6,
+      "timestamp": "2026-12-17T15:20:25",
+      "lat": 46.4767,
+      "lon": 30.754203,
+      "accuracy_m": 8.2,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 7,
+      "timestamp": "2026-12-17T15:20:30",
+      "lat": 46.476744,
+      "lon": 30.754256,
+      "accuracy_m": 7.6,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 8,
+      "timestamp": "2026-12-17T15:20:35",
+      "lat": 46.47679,
+      "lon": 30.754307,
+      "accuracy_m": 6.7,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 9,
+      "timestamp": "2026-12-17T15:20:40",
+      "lat": 46.476836,
+      "lon": 30.754357,
+      "accuracy_m": 6.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 10,
+      "timestamp": "2026-12-17T15:20:45",
+      "lat": 46.476883,
+      "lon": 30.754405,
+      "accuracy_m": 7.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 11,
+      "timestamp": "2026-12-17T15:20:50",
+      "lat": 46.47693,
+      "lon": 30.75445,
+      "accuracy_m": 8.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 12,
+      "timestamp": "2026-12-17T15:20:55",
+      "lat": 46.476976,
+      "lon": 30.754492,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 13,
+      "timestamp": "2026-12-17T15:21:00",
+      "lat": 46.477023,
+      "lon": 30.754532,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 14,
+      "timestamp": "2026-12-17T15:21:05",
+      "lat": 46.477069,
+      "lon": 30.754569,
+      "accuracy_m": 8.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 15,
+      "timestamp": "2026-12-17T15:21:10",
+      "lat": 46.477113,
+      "lon": 30.754602,
+      "accuracy_m": 7.3,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 16,
+      "timestamp": "2026-12-17T15:21:15",
+      "lat": 46.477156,
+      "lon": 30.754633,
+      "accuracy_m": 6.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 17,
+      "timestamp": "2026-12-17T15:21:20",
+      "lat": 46.477198,
+      "lon": 30.75466,
+      "accuracy_m": 6.8,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 18,
+      "timestamp": "2026-12-17T15:21:25",
+      "lat": 46.477237,
+      "lon": 30.754683,
+      "accuracy_m": 7.6,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 19,
+      "timestamp": "2026-12-17T15:21:30",
+      "lat": 46.477275,
+      "lon": 30.754703,
+      "accuracy_m": 8.2,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 20,
+      "timestamp": "2026-12-17T15:21:35",
+      "lat": 46.477309,
+      "lon": 30.754719,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 21,
+      "timestamp": "2026-12-17T15:21:40",
+      "lat": 46.477341,
+      "lon": 30.754731,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 22,
+      "timestamp": "2026-12-17T15:21:45",
+      "lat": 46.47737,
+      "lon": 30.754739,
+      "accuracy_m": 7.8,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 23,
+      "timestamp": "2026-12-17T15:21:50",
+      "lat": 46.477395,
+      "lon": 30.754743,
+      "accuracy_m": 7.0,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 24,
+      "timestamp": "2026-12-17T15:21:55",
+      "lat": 46.477417,
+      "lon": 30.754744,
+      "accuracy_m": 6.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 25,
+      "timestamp": "2026-12-17T15:22:00",
+      "lat": 46.477435,
+      "lon": 30.75474,
+      "accuracy_m": 7.1,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 26,
+      "timestamp": "2026-12-17T15:22:05",
+      "lat": 46.47745,
+      "lon": 30.754733,
+      "accuracy_m": 7.9,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 27,
+      "timestamp": "2026-12-17T15:22:10",
+      "lat": 46.477461,
+      "lon": 30.754721,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 28,
+      "timestamp": "2026-12-17T15:22:15",
+      "lat": 46.477468,
+      "lon": 30.754706,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 29,
+      "timestamp": "2026-12-17T15:22:20",
+      "lat": 46.477471,
+      "lon": 30.754687,
+      "accuracy_m": 8.2,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 30,
+      "timestamp": "2026-12-17T15:22:25",
+      "lat": 46.477469,
+      "lon": 30.754665,
+      "accuracy_m": 7.6,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 31,
+      "timestamp": "2026-12-17T15:22:30",
+      "lat": 46.477464,
+      "lon": 30.754638,
+      "accuracy_m": 6.7,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 32,
+      "timestamp": "2026-12-17T15:22:35",
+      "lat": 46.477455,
+      "lon": 30.754609,
+      "accuracy_m": 6.4,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 33,
+      "timestamp": "2026-12-17T15:22:40",
+      "lat": 46.477442,
+      "lon": 30.754576,
+      "accuracy_m": 7.4,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 34,
+      "timestamp": "2026-12-17T15:22:45",
+      "lat": 46.477426,
+      "lon": 30.75454,
+      "accuracy_m": 8.1,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 35,
+      "timestamp": "2026-12-17T15:22:50",
+      "lat": 46.477405,
+      "lon": 30.7545,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 36,
+      "timestamp": "2026-12-17T15:22:55",
+      "lat": 46.477381,
+      "lon": 30.754458,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": true
+    },
+    {
+      "seq": 37,
+      "timestamp": "2026-12-17T15:23:00",
+      "lat": 46.477354,
+      "lon": 30.754414,
+      "accuracy_m": 8.0,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 38,
+      "timestamp": "2026-12-17T15:23:05",
+      "lat": 46.477324,
+      "lon": 30.754367,
+      "accuracy_m": 7.3,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 39,
+      "timestamp": "2026-12-17T15:23:10",
+      "lat": 46.47729,
+      "lon": 30.754318,
+      "accuracy_m": 6.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 40,
+      "timestamp": "2026-12-17T15:23:15",
+      "lat": 46.477254,
+      "lon": 30.754266,
+      "accuracy_m": 6.8,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 41,
+      "timestamp": "2026-12-17T15:23:20",
+      "lat": 46.477216,
+      "lon": 30.754213,
+      "accuracy_m": 7.6,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 42,
+      "timestamp": "2026-12-17T15:23:25",
+      "lat": 46.477175,
+      "lon": 30.754159,
+      "accuracy_m": 8.2,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 43,
+      "timestamp": "2026-12-17T15:23:30",
+      "lat": 46.477133,
+      "lon": 30.754103,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 44,
+      "timestamp": "2026-12-17T15:23:35",
+      "lat": 46.477089,
+      "lon": 30.754047,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 45,
+      "timestamp": "2026-12-17T15:23:40",
+      "lat": 46.477044,
+      "lon": 30.753989,
+      "accuracy_m": 7.8,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 46,
+      "timestamp": "2026-12-17T15:23:45",
+      "lat": 46.476997,
+      "lon": 30.753932,
+      "accuracy_m": 7.0,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 47,
+      "timestamp": "2026-12-17T15:23:50",
+      "lat": 46.476951,
+      "lon": 30.753874,
+      "accuracy_m": 6.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 48,
+      "timestamp": "2026-12-17T15:23:55",
+      "lat": 46.476904,
+      "lon": 30.753816,
+      "accuracy_m": 7.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 49,
+      "timestamp": "2026-12-17T15:24:00",
+      "lat": 46.476857,
+      "lon": 30.753758,
+      "accuracy_m": 7.9,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 50,
+      "timestamp": "2026-12-17T15:24:05",
+      "lat": 46.47681,
+      "lon": 30.753701,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 51,
+      "timestamp": "2026-12-17T15:24:10",
+      "lat": 46.476765,
+      "lon": 30.753645,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 52,
+      "timestamp": "2026-12-17T15:24:15",
+      "lat": 46.47672,
+      "lon": 30.75359,
+      "accuracy_m": 8.2,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 53,
+      "timestamp": "2026-12-17T15:24:20",
+      "lat": 46.476677,
+      "lon": 30.753537,
+      "accuracy_m": 7.6,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 54,
+      "timestamp": "2026-12-17T15:24:25",
+      "lat": 46.476635,
+      "lon": 30.753485,
+      "accuracy_m": 6.7,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 55,
+      "timestamp": "2026-12-17T15:24:30",
+      "lat": 46.476596,
+      "lon": 30.753435,
+      "accuracy_m": 6.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 56,
+      "timestamp": "2026-12-17T15:24:35",
+      "lat": 46.476559,
+      "lon": 30.753387,
+      "accuracy_m": 7.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 57,
+      "timestamp": "2026-12-17T15:24:40",
+      "lat": 46.476525,
+      "lon": 30.753341,
+      "accuracy_m": 8.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 58,
+      "timestamp": "2026-12-17T15:24:45",
+      "lat": 46.476493,
+      "lon": 30.753298,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 59,
+      "timestamp": "2026-12-17T15:24:50",
+      "lat": 46.476464,
+      "lon": 30.753258,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 60,
+      "timestamp": "2026-12-17T15:24:55",
+      "lat": 46.476439,
+      "lon": 30.75322,
+      "accuracy_m": 8.0,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 61,
+      "timestamp": "2026-12-17T15:25:00",
+      "lat": 46.476417,
+      "lon": 30.753186,
+      "accuracy_m": 7.3,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 62,
+      "timestamp": "2026-12-17T15:25:05",
+      "lat": 46.476399,
+      "lon": 30.753155,
+      "accuracy_m": 6.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 63,
+      "timestamp": "2026-12-17T15:25:10",
+      "lat": 46.476385,
+      "lon": 30.753127,
+      "accuracy_m": 6.8,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 64,
+      "timestamp": "2026-12-17T15:25:15",
+      "lat": 46.476374,
+      "lon": 30.753103,
+      "accuracy_m": 7.6,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 65,
+      "timestamp": "2026-12-17T15:25:20",
+      "lat": 46.476367,
+      "lon": 30.753083,
+      "accuracy_m": 8.2,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 66,
+      "timestamp": "2026-12-17T15:25:25",
+      "lat": 46.476364,
+      "lon": 30.753066,
+      "accuracy_m": 8.5,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 67,
+      "timestamp": "2026-12-17T15:25:30",
+      "lat": 46.476366,
+      "lon": 30.753053,
+      "accuracy_m": 8.3,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 68,
+      "timestamp": "2026-12-17T15:25:35",
+      "lat": 46.476371,
+      "lon": 30.753044,
+      "accuracy_m": 7.8,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 69,
+      "timestamp": "2026-12-17T15:25:40",
+      "lat": 46.47638,
+      "lon": 30.753039,
+      "accuracy_m": 7.0,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 70,
+      "timestamp": "2026-12-17T15:25:45",
+      "lat": 46.476393,
+      "lon": 30.753038,
+      "accuracy_m": 6.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 71,
+      "timestamp": "2026-12-17T15:25:50",
+      "lat": 46.47641,
+      "lon": 30.753041,
+      "accuracy_m": 7.1,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 72,
+      "timestamp": "2026-12-17T15:25:55",
+      "lat": 46.476431,
+      "lon": 30.753047,
+      "accuracy_m": 7.9,
+      "state": "ACTIVE",
+      "offline_cached": false
+    },
+    {
+      "seq": 73,
+      "timestamp": "2026-12-17T15:26:00",
+      "lat": 46.476455,
+      "lon": 30.753058,
+      "accuracy_m": 8.4,
+      "state": "ACTIVE",
+      "offline_cached": false
+    }
+  ]
+}
