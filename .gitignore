@@ -1,0 +1,25 @@
+# Secrets & local config
+**/local.properties
+.env
+*.keystore
+*.jks
+
+# Flutter / Dart build artifacts
+**/build/
+**/.dart_tool/
+**/.packages
+**/pubspec.lock
+**/.flutter-plugins*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Large / non-code practice documents & private notes
+*.docx
+*.pdf
+*.pptx
+*ШПАРГАЛКА*
