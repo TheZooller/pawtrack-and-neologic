@@ -1,0 +1,1472 @@
+/* ==========================================================================
+   PawTrack — Дизайн-система (тепла природна палітра, 60/30/10)
+   Радіуси: суворо 12px (картки/поля) та 999px (кнопки/чіпи/аватар).
+   Сітка відступів: 4 / 8 / 12 / 16 / 24 px. Без градієнтів.
+   ========================================================================== */
+
+:root {
+  --bg: #FAF6F0;
+  --surface: #FFFFFF;
+  --ink: #2B2622;
+  --muted: #6B635C;
+  --border: #E8DFD3;
+
+  --accent: #E2693A;
+  --accent-btn: #BF4B1E;
+  --accent-press: #A63F18;
+  --accent-soft: #FCEEE8;
+
+  --moss: #4F7A5A;
+  --moss-soft: #EAF2EC;
+
+  --amber: #F0B33C;
+  --amber-ink: #8C5F0A;
+  --amber-soft: #FDF5E4;
+
+  --danger: #C93A2E;
+  --danger-soft: #FBEAE8;
+
+  --r-card: 12px;
+  --r-pill: 999px;
+
+  --font: 'Golos Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: #EFE8DC;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.phone-shell {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+@media (min-width: 460px) {
+  .phone-shell {
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+  }
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Шапка */
+.app-bar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 56px;
+  padding: 0 16px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-pill);
+  background: var(--accent);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-mark svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2;
+}
+
+.brand-name {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.header-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bones-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--amber-ink);
+  background: var(--amber-soft);
+  border: 1px solid #F3D99D;
+  border-radius: var(--r-pill);
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.bones-pill svg {
+  width: 14px;
+  height: 14px;
+}
+
+.status-dot {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.status-dot::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: var(--r-pill);
+  background: var(--moss);
+}
+
+.status-dot.offline {
+  color: var(--amber-ink);
+  background: var(--amber-soft);
+  border-color: #F3D99D;
+}
+
+.status-dot.offline::before {
+  background: var(--amber);
+}
+
+/* Жива плашка повернення до активного вигулу */
+.active-walk-bar {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #3E6347;
+  background: var(--moss);
+  color: #FFFFFF;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+/* Прихована панель Debug (5 тапів по версії) */
+.debug-drawer {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.debug-drawer h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.rules-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Область екранів */
+.viewport {
+  flex: 1;
+  padding: 16px 16px 96px;
+  min-width: 0;
+}
+
+.screen {
+  display: none;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.screen.active {
+  display: flex;
+}
+
+/* Типографіка */
+h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.meta-strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.amber-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--amber-ink);
+}
+
+.danger-text {
+  color: var(--danger) !important;
+}
+
+/* Сітки та картки */
+.section-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+}
+
+.row-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  min-width: 0;
+}
+
+.stack-8 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.stack-12 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 16px;
+  min-width: 0;
+}
+
+/* Перемикач собак (чіпи) */
+.dog-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: none;
+}
+
+.dog-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.dog-chip {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.dog-chip.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+}
+
+.dog-chip.add-chip {
+  border-style: dashed;
+  color: var(--accent-btn);
+  border-color: var(--accent);
+  background: transparent;
+}
+
+/* Головний блок собаки */
+.dog-hero {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 0;
+}
+
+.dog-photo {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  background: var(--border);
+  flex-shrink: 0;
+  border: 2px solid var(--surface);
+}
+
+.dog-photo-sm {
+  width: 52px;
+  height: 52px;
+}
+
+.dog-hero-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.dog-title {
+  font-size: 22px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* Список собак у профілі */
+.dog-list-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  background: var(--bg);
+}
+
+/* Модальне вікно додавання собаки */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(43, 38, 34, 0.45);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+}
+
+@media (min-width: 460px) {
+  .modal-backdrop {
+    align-items: center;
+  }
+}
+
+.modal-sheet {
+  width: 100%;
+  max-width: 406px;
+  max-height: 90dvh;
+  overflow-y: auto;
+  background: var(--surface);
+  border-radius: var(--r-card);
+  border: 1px solid var(--border);
+  padding: 18px;
+}
+
+.photo-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-btn {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.file-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.quick-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Статистика на головній */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.stat-val {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-lbl {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.25;
+}
+
+/* Форми та поля */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  min-width: 0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="datetime-local"],
+select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: 46px;
+  padding: 0 12px;
+  font-family: var(--font);
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.check-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.check-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-btn);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.inline-select {
+  width: auto;
+  height: 36px;
+  font-size: 14px;
+  padding: 0 10px;
+}
+
+/* Кнопки (суворо pill-радіус 999px) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: var(--r-pill);
+  border: 1px solid transparent;
+  font-family: var(--font);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.08s ease, opacity 0.15s ease;
+  user-select: none;
+  white-space: nowrap;
+  max-width: 100%;
+}
+
+.btn svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-lg {
+  min-height: 50px;
+  font-size: 16px;
+}
+
+.btn-xl {
+  min-height: 56px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn.primary {
+  background: var(--accent-btn);
+  color: #FFFFFF;
+}
+
+.btn.primary:hover:not(:disabled) {
+  background: var(--accent-press);
+}
+
+.btn.secondary {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.btn.secondary:hover:not(:disabled) {
+  background: var(--bg);
+}
+
+.btn.moss {
+  background: var(--moss);
+  color: #FFFFFF;
+}
+
+.btn.amber {
+  background: var(--amber);
+  color: var(--ink);
+}
+
+.btn.danger {
+  background: var(--danger);
+  color: #FFFFFF;
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  padding: 6px 4px;
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-btn);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.text-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Активний вигул */
+.walk-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.state-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--r-pill);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.state-pill.idle,
+.state-pill.completed {
+  background: #ECE6DC;
+  color: var(--ink);
+}
+
+.state-pill.running {
+  background: var(--moss-soft);
+  color: var(--moss);
+}
+
+.state-pill.paused {
+  background: var(--amber-soft);
+  color: var(--amber-ink);
+}
+
+.banner {
+  padding: 12px 14px;
+  border-radius: var(--r-card);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.banner.error {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid #F1C2BE;
+}
+
+.banner.info {
+  background: var(--amber-soft);
+  color: var(--amber-ink);
+  border: 1px solid #F3D99D;
+}
+
+.map-wrap {
+  width: 100%;
+  border-radius: var(--r-card);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #EAE4DA;
+}
+
+.leaflet-map {
+  width: 100%;
+  height: 230px;
+  z-index: 1;
+}
+
+/* Приглушений теплий тон тайлів (лінія маршруту та зони залишаються яскравими) */
+.leaflet-tile-pane {
+  filter: saturate(0.35) contrast(0.92) brightness(1.04) sepia(0.12);
+}
+
+.leaflet-map-sm {
+  height: 190px;
+}
+
+.timer-block {
+  text-align: center;
+  padding: 4px 0;
+}
+
+.timer-digits {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.sub-metrics {
+  margin-top: 6px;
+  font-size: 16px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.sub-metrics strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.sub-metrics .sep {
+  margin: 0 8px;
+}
+
+.events-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.chip-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 10px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.chip-btn svg {
+  width: 16px;
+  height: 16px;
+  color: var(--muted);
+}
+
+.chip-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.chip-btn:active:not(:disabled) {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+/* Кнопка завершення з утриманням 1,5 с */
+.hold-btn {
+  position: relative;
+  overflow: hidden;
+  padding: 0 12px;
+  touch-action: none;
+}
+
+.hold-fill {
+  position: absolute;
+  inset: 0;
+  width: 0%;
+  background: rgba(43, 38, 34, 0.35);
+  pointer-events: none;
+  transition: width 0s linear;
+}
+
+.hold-label {
+  position: relative;
+  z-index: 1;
+  font-size: 14px;
+  white-space: normal;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.walk-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 36px;
+}
+
+/* Стрічка подій під час вигулу (з часом та мініатюрами фото) */
+.event-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.event-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.event-time {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.event-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.event-del {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1;
+  padding: 4px 6px;
+  cursor: pointer;
+}
+
+.event-del:hover {
+  color: var(--danger);
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--r-card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.lightbox-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 92vw;
+  max-height: 90dvh;
+}
+
+.lightbox-wrap img {
+  max-width: 100%;
+  max-height: 76dvh;
+  border-radius: var(--r-card);
+  object-fit: contain;
+}
+
+.form-error {
+  color: var(--danger);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Стрічка спільноти (легка соцмережа собак) */
+.feed-post {
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 12px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feed-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feed-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  background: var(--border);
+  flex-shrink: 0;
+}
+
+.feed-photo {
+  width: 100%;
+  max-height: 210px;
+  object-fit: cover;
+  border-radius: var(--r-card);
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.feed-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.feed-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.feed-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.feed-btn.active {
+  border-color: var(--accent);
+  color: var(--accent-btn);
+  background: var(--accent-soft);
+}
+
+.feed-btn.active svg {
+  fill: var(--accent);
+}
+
+.feed-btn.joined {
+  border-color: var(--moss);
+  color: var(--moss);
+  background: var(--moss-soft);
+}
+
+/* Нові патерни з референсів (DogPack, Sniffspot, Dogo, Pet Sitter Profit) */
+.field-lbl {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.slot-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.slot-chip {
+  height: 38px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0 8px;
+}
+
+.slot-chip.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-btn);
+  font-weight: 600;
+}
+
+/* Мульти-вигул: вибір собак на прогулянку */
+.walk-dogs-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.avatar-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 2px 12px 2px 4px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.avatar-pill img {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+}
+
+.avatar-pill.selected {
+  border-color: var(--moss);
+  background: var(--moss-soft);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Шапка підсумку вигулу (DogPack Walk Details) */
+.summary-hero-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-stack img {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-pill);
+  object-fit: cover;
+  border: 2px solid var(--bg);
+  margin-left: -10px;
+}
+
+.avatar-stack img:first-child {
+  margin-left: 0;
+}
+
+.progress-bar.terra {
+  background: var(--accent);
+}
+
+/* Нагадування про здоров’я (Dogo) */
+.health-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+}
+
+/* Картка заробітку вигульника (Pet Sitter Profit) */
+.earnings-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.earnings-big {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--moss);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.earnings-subgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--bg);
+}
+
+/* Бейджі верифікації (PetBacker) */
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  background: var(--moss-soft);
+  color: var(--moss);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trust-pill svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Сітка візуальних досягнень із рівнями (DogPack My Badges) */
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.badge-card {
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 12px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.badge-card.unlocked {
+  border-color: #C7DEC9;
+  background: var(--surface);
+}
+
+.badge-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--r-pill);
+  background: var(--border);
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.badge-card.unlocked .badge-icon {
+  background: var(--amber-soft);
+  color: var(--amber-ink);
+}
+
+.badge-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Коментарі та підписка у стрічці */
+.follow-pill {
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.follow-pill.following {
+  background: var(--moss-soft);
+  border-color: var(--moss);
+  color: var(--moss);
+}
+
+.comments-wrap {
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.comment-line {
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.comment-form {
+  display: flex;
+  gap: 6px;
+}
+
+.comment-form input {
+  height: 36px;
+  font-size: 13px;
+  background: var(--surface);
+}
+
+.comment-form button {
+  min-height: 36px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+/* Картки списків (історія, мітки, радар) */
+.list-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.list-item.clickable {
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+}
+
+.list-item.clickable:hover {
+  border-color: var(--accent);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tag.danger { background: var(--danger-soft); color: var(--danger); }
+.tag.moss { background: var(--moss-soft); color: var(--moss); }
+.tag.amber { background: var(--amber-soft); color: var(--amber-ink); }
+.tag.neutral { background: var(--bg); color: var(--muted); }
+
+.empty-state {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--r-card);
+  padding: 20px 16px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.mark-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.mark-btn {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.mark-btn:hover {
+  border-color: var(--accent);
+}
+
+/* Профіль: досягнення, магазин, клуб */
+.ach-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.shop-item {
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  padding: 12px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.shop-item-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: var(--r-pill);
+  background: var(--border);
+  overflow: hidden;
+  margin: 8px 0 4px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--moss);
+  border-radius: var(--r-pill);
+}
+
+.summary-kv {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+  padding: 4px 0;
+  border-bottom: 1px solid var(--bg);
+}
+
+.summary-kv:last-child {
+  border-bottom: none;
+}
+
+.version-note {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 8px 0 16px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Нижня навігація (суворо 4 вкладки) */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  height: 68px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  z-index: 40;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--muted);
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 4px;
+}
+
+.nav-item svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.75;
+}
+
+.nav-item.active {
+  color: var(--accent-btn);
+  font-weight: 600;
+}
+
+.nav-item.active svg {
+  stroke-width: 2.25;
+}
+
+/* Зменшуємо шрифт кнопок контролю на дуже вузьких екранах */
+@media (max-width: 360px) {
+  .timer-digits { font-size: 40px; }
+  .hold-label { font-size: 13px; }
+}
